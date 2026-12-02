@@ -12,7 +12,7 @@ use Illuminate\Database\Eloquent\Factories\Factory;
 class JobApplicationFactory extends Factory
 {
 	/**
-	 * Standardwerte für Testdaten.
+	 * Default values for test data.
 	 *
 	 * @return array<string, mixed>
 	 */
@@ -37,7 +37,7 @@ class JobApplicationFactory extends Factory
 	}
 
 	/**
-	 * Setzt einen bestimmten Status.
+	 * Sets a specific status.
 	 *
 	 * @param ApplicationStatus $status
 	 * @return static

@@ -7,7 +7,7 @@ use Illuminate\Support\Carbon;
 use Laravel\Sanctum\Sanctum;
 
 /**
- * Gültige API-Daten.
+ * Valid API data.
  *
  * @param array $overrides
  * @return array

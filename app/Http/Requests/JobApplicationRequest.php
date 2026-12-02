@@ -9,7 +9,7 @@ use Illuminate\Validation\Rule;
 class JobApplicationRequest extends FormRequest
 {
 	/**
-	 * Validierungsregeln.
+	 * Validation rules.
 	 *
 	 * @return array<string, mixed>
 	 */
@@ -30,7 +30,7 @@ class JobApplicationRequest extends FormRequest
 	}
 
 	/**
-	 * Bereitet die Checkbox vor.
+	 * Prepares the checkbox.
 	 *
 	 * @return void
 	 */
@@ -40,7 +40,7 @@ class JobApplicationRequest extends FormRequest
 	}
 
 	/**
-	 * Deutsche Fehlermeldungen.
+	 * German error messages.
 	 *
 	 * @return array<string, string>
 	 */
@@ -57,7 +57,7 @@ class JobApplicationRequest extends FormRequest
 	}
 
 	/**
-	 * Deutsche Feldnamen.
+	 * German field names.
 	 *
 	 * @return array<string, string>
 	 */

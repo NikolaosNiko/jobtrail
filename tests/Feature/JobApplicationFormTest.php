@@ -4,7 +4,7 @@ use App\Enums\ApplicationStatus;
 use App\Models\JobApplication;
 
 /**
- * Gültige Formulardaten.
+ * Valid form data.
  *
  * @param array $overrides
  * @return array

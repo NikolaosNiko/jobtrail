@@ -13,7 +13,7 @@ use Illuminate\Http\Resources\Json\AnonymousResourceCollection;
 class JobApplicationController extends Controller
 {
 	/**
-	 * Legt eine Stelle als gemerkt an.
+	 * Stores a job as saved.
 	 *
 	 * @param StoreJobApplicationRequest $request
 	 * @return JsonResponse
@@ -47,7 +47,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Liefert fällige Follow-ups.
+	 * Returns due follow-ups.
 	 *
 	 * @return AnonymousResourceCollection
 	 */
@@ -61,7 +61,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Markiert eine Bewerbung als erinnert.
+	 * Marks an application as reminded.
 	 *
 	 * @param JobApplication $application
 	 * @return JobApplicationResource

@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Schema;
 return new class extends Migration
 {
 	/**
-	 * Fügt das Erinnerungsdatum hinzu.
+	 * Adds the reminded date.
 	 *
 	 * @return void
 	 */
@@ -21,7 +21,7 @@ return new class extends Migration
 	}
 
 	/**
-	 * Entfernt das Erinnerungsdatum.
+	 * Removes the reminded date.
 	 *
 	 * @return void
 	 */

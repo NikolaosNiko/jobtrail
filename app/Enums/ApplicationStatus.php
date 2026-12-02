@@ -11,7 +11,7 @@ enum ApplicationStatus: string
 	case Rejected = 'rejected';
 
 	/**
-	 * Deutscher Anzeigename.
+	 * German display label.
 	 *
 	 * @return string
 	 */
@@ -27,7 +27,7 @@ enum ApplicationStatus: string
 	}
 
 	/**
-	 * Prüft, ob der Prozess abgeschlossen ist.
+	 * Checks whether the process is finished.
 	 *
 	 * @return bool
 	 */
@@ -37,7 +37,7 @@ enum ApplicationStatus: string
 	}
 
 	/**
-	 * Alle Status als Auswahlliste.
+	 * All statuses as select options.
 	 *
 	 * @return array<string, string>
 	 */

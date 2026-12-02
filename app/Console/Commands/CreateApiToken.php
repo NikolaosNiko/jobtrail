@@ -13,7 +13,7 @@ class CreateApiToken extends Command
 	protected $description = 'Erzeugt einen API-Token für n8n und ersetzt den alten';
 
 	/**
-	 * Erzeugt den Token.
+	 * Creates the token.
 	 *
 	 * @return int
 	 */

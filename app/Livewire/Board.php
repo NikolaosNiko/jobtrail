@@ -14,7 +14,7 @@ use Livewire\Component;
 class Board extends Component
 {
 	/**
-	 * Verschiebt eine Karte in eine Spalte.
+	 * Moves a card to a column.
 	 *
 	 * @param int $id
 	 * @param string $status
@@ -27,7 +27,7 @@ class Board extends Component
 	}
 
 	/**
-	 * Rendert das Board.
+	 * Renders the board.
 	 *
 	 * @return View
 	 */

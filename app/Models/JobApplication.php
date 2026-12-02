@@ -29,7 +29,7 @@ class JobApplication extends Model
 	];
 
 	/**
-	 * Attribut-Casts.
+	 * Attribute casts.
 	 *
 	 * @return array<string, string>
 	 */
@@ -46,7 +46,7 @@ class JobApplication extends Model
 	// Custom Functions
 
 	/**
-	 * Verschiebt die Bewerbung in einen Status.
+	 * Moves the application to a status.
 	 *
 	 * @param ApplicationStatus $status
 	 * @return void
@@ -59,7 +59,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt fehlendes Bewerbungsdatum.
+	 * Sets a missing applied date.
 	 *
 	 * @return void
 	 */
@@ -71,7 +71,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Markiert die Bewerbung als erinnert.
+	 * Marks the application as reminded.
 	 *
 	 * @return void
 	 */
@@ -86,7 +86,7 @@ class JobApplication extends Model
 	// Scopes
 
 	/**
-	 * Neueste Bewerbungen zuerst.
+	 * Newest applications first.
 	 *
 	 * @param Builder $query
 	 * @return Builder
@@ -97,7 +97,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Bewerbungen, bei denen nachgefasst werden sollte.
+	 * Applications that need a follow-up.
 	 *
 	 * @param Builder $query
 	 * @param int $days
@@ -111,7 +111,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Filtert nach Link zur Anzeige.
+	 * Filters by job URL.
 	 *
 	 * @param Builder $query
 	 * @param string $job_url
@@ -122,10 +122,10 @@ class JobApplication extends Model
 		return $query->where(self::$fields['jobUrl'], $job_url);
 	}
 
-	// Get und Set
+	// Get and Set
 
 	/**
-	 * Liefert die ID.
+	 * Returns the ID.
 	 *
 	 * @return int|null
 	 */
@@ -135,7 +135,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert den Firmennamen.
+	 * Returns the company name.
 	 *
 	 * @return string|null
 	 */
@@ -145,7 +145,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt den Firmennamen.
+	 * Sets the company name.
 	 *
 	 * @param string $company_name
 	 * @return void
@@ -156,7 +156,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert den Stellentitel.
+	 * Returns the job title.
 	 *
 	 * @return string|null
 	 */
@@ -166,7 +166,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt den Stellentitel.
+	 * Sets the job title.
 	 *
 	 * @param string $job_title
 	 * @return void
@@ -177,7 +177,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert den Link zur Anzeige.
+	 * Returns the job URL.
 	 *
 	 * @return string|null
 	 */
@@ -187,7 +187,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt den Link zur Anzeige.
+	 * Sets the job URL.
 	 *
 	 * @param string|null $job_url
 	 * @return void
@@ -198,7 +198,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert den Ort.
+	 * Returns the location.
 	 *
 	 * @return string|null
 	 */
@@ -208,7 +208,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt den Ort.
+	 * Sets the location.
 	 *
 	 * @param string|null $location
 	 * @return void
@@ -219,7 +219,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Gibt an, ob Remote möglich ist.
+	 * Returns whether remote work is possible.
 	 *
 	 * @return bool
 	 */
@@ -229,7 +229,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt die Remote-Option.
+	 * Sets the remote option.
 	 *
 	 * @param bool $is_remote
 	 * @return void
@@ -240,7 +240,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert das Mindestgehalt.
+	 * Returns the minimum salary.
 	 *
 	 * @return int|null
 	 */
@@ -250,7 +250,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt das Mindestgehalt.
+	 * Sets the minimum salary.
 	 *
 	 * @param int|null $salary_min
 	 * @return void
@@ -261,7 +261,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert das Maximalgehalt.
+	 * Returns the maximum salary.
 	 *
 	 * @return int|null
 	 */
@@ -271,7 +271,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt das Maximalgehalt.
+	 * Sets the maximum salary.
 	 *
 	 * @param int|null $salary_max
 	 * @return void
@@ -282,7 +282,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert den Status.
+	 * Returns the status.
 	 *
 	 * @return ApplicationStatus|null
 	 */
@@ -292,7 +292,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt den Status.
+	 * Sets the status.
 	 *
 	 * @param ApplicationStatus $status
 	 * @return void
@@ -303,7 +303,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert das Bewerbungsdatum.
+	 * Returns the applied date.
 	 *
 	 * @return Carbon|null
 	 */
@@ -313,7 +313,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt das Bewerbungsdatum.
+	 * Sets the applied date.
 	 *
 	 * @param Carbon|string|null $applied_at
 	 * @return void
@@ -324,7 +324,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert das Erinnerungsdatum.
+	 * Returns the reminded date.
 	 *
 	 * @return Carbon|null
 	 */
@@ -334,7 +334,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt das Erinnerungsdatum.
+	 * Sets the reminded date.
 	 *
 	 * @param Carbon|null $reminded_at
 	 * @return void
@@ -345,7 +345,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert die Notizen.
+	 * Returns the notes.
 	 *
 	 * @return string|null
 	 */
@@ -355,7 +355,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Setzt die Notizen.
+	 * Sets the notes.
 	 *
 	 * @param string|null $notes
 	 * @return void
@@ -366,7 +366,7 @@ class JobApplication extends Model
 	}
 
 	/**
-	 * Liefert das Erstellungsdatum.
+	 * Returns the creation date.
 	 *
 	 * @return Carbon|null
 	 */

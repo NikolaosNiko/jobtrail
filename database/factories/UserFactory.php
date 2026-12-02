@@ -15,7 +15,7 @@ class UserFactory extends Factory
 	protected static ?string $password;
 
 	/**
-	 * Standardwerte für Testdaten.
+	 * Default values for test data.
 	 *
 	 * @return array<string, mixed>
 	 */

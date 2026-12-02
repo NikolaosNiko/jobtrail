@@ -11,7 +11,7 @@ use Illuminate\View\View;
 class JobApplicationController extends Controller
 {
 	/**
-	 * Zeigt das Formular zum Anlegen.
+	 * Shows the create form.
 	 *
 	 * @return View
 	 */
@@ -24,7 +24,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Speichert eine neue Bewerbung.
+	 * Stores a new application.
 	 *
 	 * @param JobApplicationRequest $request
 	 * @return RedirectResponse
@@ -41,7 +41,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Zeigt das Formular zum Bearbeiten.
+	 * Shows the edit form.
 	 *
 	 * @param JobApplication $application
 	 * @return View
@@ -52,7 +52,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Speichert Änderungen an einer Bewerbung.
+	 * Saves changes to an application.
 	 *
 	 * @param JobApplicationRequest $request
 	 * @param JobApplication $application
@@ -69,7 +69,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Löscht eine Bewerbung.
+	 * Deletes an application.
 	 *
 	 * @param JobApplication $application
 	 * @return RedirectResponse
@@ -84,7 +84,7 @@ class JobApplicationController extends Controller
 	}
 
 	/**
-	 * Überträgt Formularwerte ins Model.
+	 * Copies form values to the model.
 	 *
 	 * @param JobApplication $application
 	 * @param JobApplicationRequest $request

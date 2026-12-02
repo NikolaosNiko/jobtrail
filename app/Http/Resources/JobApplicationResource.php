@@ -12,7 +12,7 @@ use Illuminate\Http\Resources\Json\JsonResource;
 class JobApplicationResource extends JsonResource
 {
 	/**
-	 * Wandelt die Bewerbung in JSON um.
+	 * Transforms the application to JSON.
 	 *
 	 * @param Request $request
 	 * @return array<string, mixed>

@@ -25,7 +25,7 @@ class User extends Authenticatable
 	];
 
 	/**
-	 * Attribut-Casts.
+	 * Attribute casts.
 	 *
 	 * @return array<string, string>
 	 */
@@ -44,7 +44,7 @@ class User extends Authenticatable
 	// Scopes
 
 	/**
-	 * Filtert nach E-Mail-Adresse.
+	 * Filters by email address.
 	 *
 	 * @param Builder $query
 	 * @param string $email
@@ -55,10 +55,10 @@ class User extends Authenticatable
 		return $query->where(self::$fields['email'], $email);
 	}
 
-	// Get und Set
+	// Get and Set
 
 	/**
-	 * Liefert die ID.
+	 * Returns the ID.
 	 *
 	 * @return int|null
 	 */
@@ -68,7 +68,7 @@ class User extends Authenticatable
 	}
 
 	/**
-	 * Liefert den Namen.
+	 * Returns the name.
 	 *
 	 * @return string|null
 	 */
@@ -78,7 +78,7 @@ class User extends Authenticatable
 	}
 
 	/**
-	 * Setzt den Namen.
+	 * Sets the name.
 	 *
 	 * @param string $name
 	 * @return void
@@ -89,7 +89,7 @@ class User extends Authenticatable
 	}
 
 	/**
-	 * Liefert die E-Mail-Adresse.
+	 * Returns the email address.
 	 *
 	 * @return string|null
 	 */
@@ -99,7 +99,7 @@ class User extends Authenticatable
 	}
 
 	/**
-	 * Setzt die E-Mail-Adresse.
+	 * Sets the email address.
 	 *
 	 * @param string $email
 	 * @return void
@@ -110,7 +110,7 @@ class User extends Authenticatable
 	}
 
 	/**
-	 * Setzt das Passwort.
+	 * Sets the password.
 	 *
 	 * @param string $password
 	 * @return void

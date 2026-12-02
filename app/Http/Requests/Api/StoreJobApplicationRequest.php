@@ -8,7 +8,7 @@ use Illuminate\Validation\Rule;
 class StoreJobApplicationRequest extends FormRequest
 {
 	/**
-	 * Validierungsregeln.
+	 * Validation rules.
 	 *
 	 * @return array<string, mixed>
 	 */

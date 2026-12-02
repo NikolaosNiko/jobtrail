@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
 	use WithoutModelEvents;
 
 	/**
-	 * Legt Beispieldaten an.
+	 * Creates sample data.
 	 *
 	 * @return void
 	 */
